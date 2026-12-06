@@ -1,0 +1,12 @@
+name: MobMoneyPlugin
+version: '1.0.0'
+main: com.example.mobmoney.MobMoneyPlugin
+api-version: '1.21'
+depend: [Vault]
+commands:
+  mobmoney:
+    description: Manage mob spawn zones, rewards, and spawns
+    permission: mobmoney.admin
+permissions:
+  mobmoney.admin:
+    default: op
