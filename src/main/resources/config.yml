@@ -1,0 +1,35 @@
+# Default number of mobs spawned per zone
+default-spawn-amount: 5
+
+# Automatic mob respawn settings for all zones
+auto-spawn:
+  enabled: true
+  interval-minutes: 2.0
+
+# Hologram format above spawned mobs (& for colors)
+# {mob} = small caps mob label, {min} / {max} = reward range
+hologram-format: "&6ᴍᴏɴᴇʏ &e{mob} &7(&a${min}&7-&a${max}&7)"
+
+# Chat alert when killing a mob (non-bold green money, lowercase)
+kill-message: "&a+ ${amount} &7| &fkilled &e{mob}"
+
+# Small caps labels per mob
+mob-labels:
+  CHICKEN: "&eᴄʜɪᴄᴋᴇɴ"
+  COW: "&6ᴄᴏᴡ"
+  SHEEP: "&fꜱʜᴇᴇᴘ"
+
+# Random money range per mob
+mob-rewards:
+  CHICKEN:
+    min: 1000.0
+    max: 1500.0
+  COW:
+    min: 1500.0
+    max: 3000.0
+  SHEEP:
+    min: 1000.0
+    max: 2500.0
+
+# Created spawn zones
+zones: {}
