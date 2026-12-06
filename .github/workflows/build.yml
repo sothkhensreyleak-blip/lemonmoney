@@ -1,4 +1,4 @@
-name: Build Lemonmoney JAR
+name: Build LemonMoney JAR
 
 on:
   push:
@@ -28,5 +28,5 @@ jobs:
       - name: Upload compiled JAR artifact
         uses: actions/upload-artifact@v4
         with:
-          name: MobMoneyPlugin-JAR
-          path: target/MobMoneyPlugin.jar
+          name: LemonMoney-1.1.0-JAR
+          path: target/LemonMoney.jar
