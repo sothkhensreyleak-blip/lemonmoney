@@ -1,0 +1,13 @@
+name: LemonMoney
+version: '1.2.0'
+main: com.lemon.money.LemonMoneyPlugin
+api-version: '1.21'
+depend: [Vault]
+commands:
+  lemonmoney:
+    description: Manage LemonMoney spawn zones, timer suffixes, mob health, and rewards
+    usage: /lemonmoney <create|delete|spawn|setmoney|setinterval|list|reload>
+    permission: lemonmoney.admin
+permissions:
+  lemonmoney.admin:
+    default: op

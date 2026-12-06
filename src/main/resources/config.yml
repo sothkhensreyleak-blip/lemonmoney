@@ -1,0 +1,45 @@
+# Default number of mobs spawned per zone
+default-spawn-amount: 5
+
+# Prevent items and XP from dropping when mobs die
+no-drops: true
+
+# Automatic mob respawn timer settings (interval-minutes supports decimals like 0.5 = 30s, 1 = 1mn, 60 = 1h)
+auto-spawn:
+  enabled: true
+  interval-minutes: 2.0
+
+# Custom max health per mob (default vanilla health: CHICKEN = 4, COW = 10, SHEEP = 10)
+mob-health:
+  CHICKEN: 4.0
+  COW: 10.0
+  SHEEP: 10.0
+
+# Hologram format above spawned mobs (& for colors, small caps style)
+# Placeholders: {mob}, {min}, {max}, {hp}
+hologram-format: "&fᴍᴏɴᴇʏ &8| &e{mob} &7(&a${min}&8-&a${max}&7) &8[&c❤ {hp}&8]"
+
+# Kill reward chat message (soft white/light-gray with subtle dark/black accent, non-bold, lowercase)
+# Placeholders: {amount}, {mob}
+kill-message: "&f+ &7${amount} &8| &fkilled &7{mob}"
+
+# Small caps labels per mob
+mob-labels:
+  CHICKEN: "&eᴄʜɪᴄᴋᴇɴ"
+  COW: "&6ᴄᴏᴡ"
+  SHEEP: "&fꜱʜᴇᴇᴘ"
+
+# Random money range per mob
+mob-rewards:
+  CHICKEN:
+    min: 1000.0
+    max: 1500.0
+  COW:
+    min: 1500.0
+    max: 3000.0
+  SHEEP:
+    min: 1000.0
+    max: 2500.0
+
+# Created spawn zones
+zones: {}
